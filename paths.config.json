@@ -1,0 +1,177 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": true,
+    "excludeCatalogJson": true,
+    "excludeViewerData": true,
+    "excludeGitManagement": false
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-23T23:03:06.693+09:00",
+      "bytes": 4921468730
+    },
+    {
+      "timestamp": "2026-12-23T23:19:04.789+09:00",
+      "bytes": 4921468730
+    },
+    {
+      "timestamp": "2026-12-23T23:44:15.816+09:00",
+      "bytes": 4921468730
+    },
+    {
+      "timestamp": "2026-12-24T00:04:03.320+09:00",
+      "bytes": 4921468730
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": true,
+  "splitTier": "region_15_blocks",
+  "pagedDatasets": {},
+  "region_blocks": {
+    "hokkaido": [
+      "01"
+    ],
+    "tohoku_north": [
+      "02",
+      "03",
+      "05"
+    ],
+    "tohoku_south": [
+      "04",
+      "06",
+      "07"
+    ],
+    "kanto_north": [
+      "08",
+      "09",
+      "10"
+    ],
+    "kanto_south": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "hokuriku": [
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "koshinetsu": [
+      "19",
+      "20"
+    ],
+    "tokai": [
+      "21",
+      "22",
+      "23",
+      "24"
+    ],
+    "kansai_north": [
+      "25",
+      "26",
+      "28"
+    ],
+    "kansai_south": [
+      "27",
+      "29",
+      "30"
+    ],
+    "sanin": [
+      "31",
+      "32"
+    ],
+    "sanyo": [
+      "33",
+      "34",
+      "35"
+    ],
+    "shikoku": [
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "kyushu_north": [
+      "40",
+      "41",
+      "42",
+      "44"
+    ],
+    "kyushu_south": [
+      "43",
+      "45",
+      "46",
+      "47"
+    ]
+  },
+  "paths": {
+    "hokkaido": {
+      "relPath": "../ksj_7z_parquet_p4_hokkaido",
+      "bytes": 495728409
+    },
+    "tohoku_north": {
+      "relPath": "../ksj_7z_parquet_p4_tohoku_north",
+      "bytes": 321753149
+    },
+    "tohoku_south": {
+      "relPath": "../ksj_7z_parquet_p4_tohoku_south",
+      "bytes": 479968236
+    },
+    "kanto_north": {
+      "relPath": "../ksj_7z_parquet_p4_kanto_north",
+      "bytes": 580892241
+    },
+    "kanto_south": {
+      "relPath": "../ksj_7z_parquet_p4_kanto_south",
+      "bytes": 760427448
+    },
+    "hokuriku": {
+      "relPath": "../ksj_7z_parquet_p4_hokuriku",
+      "bytes": 655776925
+    },
+    "koshinetsu": {
+      "relPath": "../ksj_7z_parquet_p4_koshinetsu",
+      "bytes": 168143453
+    },
+    "tokai": {
+      "relPath": "../ksj_7z_parquet_p4_tokai",
+      "bytes": 384181785
+    },
+    "kansai_north": {
+      "relPath": "../ksj_7z_parquet_p4_kansai_north",
+      "bytes": 225649627
+    },
+    "kansai_south": {
+      "relPath": "../ksj_7z_parquet_p4_kansai_south",
+      "bytes": 138149323
+    },
+    "sanin": {
+      "relPath": "../ksj_7z_parquet_p4_sanin",
+      "bytes": 59095738
+    },
+    "sanyo": {
+      "relPath": "../ksj_7z_parquet_p4_sanyo",
+      "bytes": 165892141
+    },
+    "shikoku": {
+      "relPath": "../ksj_7z_parquet_p4_shikoku",
+      "bytes": 118916720
+    },
+    "kyushu_north": {
+      "relPath": "../ksj_7z_parquet_p4_kyushu_north",
+      "bytes": 231824835
+    },
+    "kyushu_south": {
+      "relPath": "../ksj_7z_parquet_p4_kyushu_south",
+      "bytes": 135068700
+    }
+  },
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_7z_parquet_p4\\paths.config.json"
+  }
+}
